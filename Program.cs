@@ -1,12 +1,12 @@
 ﻿using System;
 
-namespace E_commerce_System
+namespace LibrarySystem
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-
+             
         }
     }
 }
