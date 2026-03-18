@@ -1,14 +1,12 @@
-﻿ 
-using System;
+﻿using System;
 
-namespace day03_EF
+namespace LibrarySystem
 {
     internal class Program
     {
         static void Main(string[] args)
-        { 
-
-
+        {
+             
         }
     }
 }

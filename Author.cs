@@ -1,23 +1,18 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.ComponentModel.DataAnnotations;
-using System.ComponentModel.DataAnnotations.Schema;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace day03_EF.Models
+namespace LibrarySystem.Models
 {
-    [Table("Writers")]
     public class Author
     {
-
-        public int Id { get; set; }
-
-         
-        [Required]
-        [MaxLength(100)]
+        public int Id { get; set; }          // Primary Key
         public string Name { get; set; }
-        public string? Country { get; set; }
+        public DateTime BirthDate { get; set; }
+
+        // Navigation Property
+        public ICollection<Book> Books { get; set; }
     }
 }
